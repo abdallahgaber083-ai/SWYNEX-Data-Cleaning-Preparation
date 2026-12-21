@@ -13,9 +13,9 @@ It is public on Kaggle: [House Sales in King County, USA](https://www.kaggle.com
 | File | What it is |
 | --- | --- |
 | `kc_house_clean.csv` | The cleaned data: 21,613 rows x 25 columns (the 21 original columns + 4 helper columns) |
-| `SWYNEX_Data_Cleaning_King_County.xlsx` | The Excel workbook I worked in: `kc_house_data` (source), `Clean_Data` (cleaned), `Cleaning_Report` (per-column check), `Pivot_Tables`, `Overview`, `Insight` |
+| `SWYNEX_Data_Cleaning_King_County.xlsx` | The Excel workbook I worked in: `kc_house_data` (source), `Clean_Data` (cleaned), `Cleaning_Report` (per-column check), `Pivot_Tables`, `Overview`, `Insight`, `view` |
 
-The workbook is included as the evidence of the Excel work. The pivot tables, overview and insight sheets were extra practice, not part of this task.
+The workbook is included as the evidence of the Excel work. The pivot tables, overview, insight and view sheets were extra practice, not part of this task.
 
 ## What was cleaned
 
